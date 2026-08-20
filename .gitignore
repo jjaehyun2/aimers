@@ -1,8 +1,7 @@
 # 대회 배포 데이터 — 재배포 금지 + 용량 초과 (train.csv 352MB, trackman_history.csv 338MB)
 open/
 
-# 학습 산출물 (train.py 로 재생성 가능)
-submit/model/
+# 제출 zip 은 model/ 로부터 verify_submission.py 가 재생성하므로 제외
 submit.zip
 
 # OMC 세션 상태
